@@ -1,0 +1,21 @@
+1. db.unicorns.update({name:"Roodles"},{$inc:{weight:-10}})
+
+2. db.unicorns.update({name:'Kenny'},{$set:{weight:603}})
+
+3. db.unicorns.find({color:"black",weight:{$gt:500}})
+
+4. db.unicorns.find().sort({vampires:-1})
+
+5. db.unicorns.find({name:"Pilot"})
+
+6. db.unicorns.update({name:"Pilot"},{$pull:{loves:"apple"}})
+
+7. db.unicorns.find({color:"white",weight:{$lt:500}})
+
+8. db.unicorns.update({name:"Pilot"},{$inc:{vampires:2}})
+
+9. db.unicorns.update({name:"Roodles"},{$inc:{weight:-10}})
+
+10. db.unicorns.find({color:"white",weight:{$gt:500}})
+
+11. db.unicorns.find({$or:[{loves:"apple"},{vampires:{$gte:63}}]})
